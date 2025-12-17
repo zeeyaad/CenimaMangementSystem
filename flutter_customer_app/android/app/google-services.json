@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "648008362846",
+    "project_id": "flutterapplication1-9fe60",
+    "storage_bucket": "flutterapplication1-9fe60.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648008362846:android:4610c66ac74ea12b487dcf",
+        "android_client_info": {
+          "package_name": "com.cinema.booking.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGW67VfubmJTP0s2GU9JTeHLwjYgOeztk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648008362846:android:5debb86356ad0c1e487dcf",
+        "android_client_info": {
+          "package_name": "com.example.cinemabookingapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGW67VfubmJTP0s2GU9JTeHLwjYgOeztk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648008362846:android:03aca4dd45ad83de487dcf",
+        "android_client_info": {
+          "package_name": "com.example.flutter_vendor_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGW67VfubmJTP0s2GU9JTeHLwjYgOeztk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

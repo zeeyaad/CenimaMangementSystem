@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="firebase_database_url"></string>
+    <string name="firebase_gcm_sender_id">648008362846</string>
+    <string name="google_app_id">1:648008362846:android:5debb86356ad0c1e487dcf</string>
+    <string name="google_crash_reporting_api_key">AIzaSyCGW67VfubmJTP0s2GU9JTeHLwjYgOeztk</string>
+    <string name="google_api_key">AIzaSyCGW67VfubmJTP0s2GU9JTeHLwjYgOeztk</string>
+    <string name="google_storage_bucket">flutterapplication1-9fe60.firebasestorage.app</string>
+    <string name="project_id">flutterapplication1-9fe60</string>
+</resources>
